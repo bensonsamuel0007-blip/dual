@@ -1,0 +1,248 @@
+ *{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'Segoe UI',Arial,sans-serif;
+}
+body{
+    background:#0f0f0f;
+    color:white;
+    line-height:1.5;
+}
+a{
+    text-decoration:none;
+    color:white;
+}
+
+ /* HEADER */
+  header{
+    background:#000;
+    padding:18px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+.logo{
+    font-size:28px;
+    font-weight:900;
+    color:#e50914;
+}
+.logo span{
+    color:white;
+    font-size:16px;
+    letter-spacing:2px;
+}
+nav a{
+    margin-left:22px;
+    font-size:15px;
+    font-weight:600;
+    color:#ccc;
+}
+nav a:hover, nav a.active{
+    color:white;
+    border-bottom:3px solid #e50914;
+    padding-bottom:5px;
+}
+.search input{
+    background:#222;
+    border:1px solid #333;
+    color:white;padding:9px 14px;
+    border-radius:20px;
+    width:200px;
+    outline:none;
+}
+
+  /* HERO */
+
+.hero{
+    height:85vh;
+    background:linear-gradient(to right,rgba(0,0,0,0.9),rgba(0,0,0,0.2)),url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1200') center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:0 5%;
+}
+.hero small{
+    background:#e50914;
+    padding:6px 12px;
+    border-radius:5px;font-weight:800;
+    letter-spacing:1px;
+    width:fit-content;
+}
+.hero h1{
+    font-size:55px;
+    line-height:1.1;
+    margin:15px 0;
+    max-width:650px;
+}
+.hero p{
+    max-width:550px;
+    color:#ddd;
+    font-size:17px;
+}
+.hero-btns{
+    margin-top:22px
+}
+.btn{
+    padding:13px 26px;
+    border-radius:6px;
+    font-weight:800;
+    display:inline-block;
+    margin-right:10px;
+    border:none;
+    cursor:pointer;
+}
+.btn-red{
+    background:#e50914;
+    color:white;
+}
+.btn-grey{
+    background:#555;
+    color:white;
+}
+
+/* SECTION */
+
+  section{
+    padding:50px 5%;
+}
+
+.sec-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:22px;
+}
+
+.sec-head h2{
+    font-size:26px;
+}
+
+.sec-head h2 span{
+    color:#e50914;
+}
+.sec-head a{
+    color:#aaa;
+    font-size:14px;
+}
+
+  /* MOVIE GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(170px,1fr));
+    gap:18px;
+}
+
+.card{background:#1a1a1a;
+    border-radius:12px;
+    overflow:hidden;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 10px 30px rgba(229,9,20,0.4);
+}
+
+.card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.card-info{
+    padding:13px;
+}
+.card-info h3{
+    font-size:15px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+}
+.card-info p{
+    font-size:13px;
+    color:#aaa;margin:5px 0;
+}
+.badge{
+    display:inline-block;
+    font-size:11px;
+    padding:3px 8px;
+    border-radius:10px;
+    font-weight:700;
+    margin-right:5px;
+}
+.b-red{
+    background:#e50914;
+}
+.b-gold{
+    background:#f5c518;
+    color:black;
+}
+.b-green{
+    background:#00b894;
+}
+
+.b-blue{
+    background: blue;
+}
+.watch{
+    display:block;text-align:center;
+    background:#e50914;
+    padding:9px;
+    border-radius:6px;
+    font-weight:700;
+    margin-top:10px;
+    font-size:14px;
+}
+
+
+/* ANIME SECTION BG */
+.anime-sec{
+    background:#141414;
+}
+.tv-sec{
+    background:#0f0f0f;
+}
+
+  /* TRENDING BAR */
+.trending{
+    display:flex;gap:15px;
+    overflow-x:auto;
+    padding-bottom:10px;
+}
+.trending::-webkit-scrollbar{
+    display:none;
+}
+.trend-card{min-width:260px;background:#1a1a1a;border-radius:12px;overflow:hidden;flex-shrink:0}
+.trend-card img{width:100%;height:150px;object-fit:cover}
+.trend-card div{padding:14px}
+
+  /* FOOTER */
+footer{
+    background:#000;color:#777;
+    text-align:center;
+    padding:35px 5%;
+    margin-top:20px;
+}
+footer b{
+    color:white;
+}
+
+@media(max-width:700px){
+.hero h1{
+    font-size:36px;
+} 
+nav{
+    display:none;
+} 
+.search{
+    display:none;
+} 
+header{
+    justify-content:center;
+    }
+}

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vx Studios - Watch Movies, Anime & TV Shows</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Vx<span>STUDIOS</span></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="anime.html">Anime</a>
+    <a href="movies.html">Movies</a>
+    <a href="tvshows.html">TV Shows</a>
+  </nav>
+  <div class="search"><input type="text" id="searchInput" placeholder="🔍 Search movies..." onkeyup="searchMovies()"></div>
+</header>
+
+<!-- ============ HOME ============ -->
+<section id="home" class="hero">
+  <small>🔥 #1 TRENDING TODAY</small>
+  <h1>Avatar: The Last Airbender - Live Action</h1>
+  <p>A young boy with the power to control all elements must save the world from the Fire Nation. Action, adventure and magic in one epic story.</p>
+  <p style="margin-top:12px;color:#f5c518">⭐ 8.5 | 2024 | Action | Fantasy | 1 Season</p>
+  <div class="hero-btns">
+    <a href="#movies" class="btn btn-red">▶ Watch Now</a>
+    <a href="#anime" class="btn btn-grey">+ My List</a>
+  </div>
+</section>
+
+<!-- TRENDING -->
+<section>
+  <div class="sec-head">
+    <h2>🔥 Trending <span>Now</span></h2><a href="#movies">See All →</a>
+</div>
+
+  <div class="trending">
+    <div class="trend-card">
+        <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?w=600">
+    <div>
+        <h3>Black Panther</h3><p>⭐ 8.0 | Action</p>
+    </div>
+
+    </div>
+
+    <div class="trend-card">
+        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=600">
+    <div>
+        <h3>Spider-Man: No Way Home</h3><p>⭐ 8.8 | Action</p>
+    </div>
+
+    </div>
+    <div class="trend-card">
+        <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=600">
+        <div>
+            <h3>The Batman</h3><p>⭐ 8.2 | Crime</p>
+        </div>
+    </div>
+    <div class="trend-card">
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=600">
+        <div>
+            <h3>Stranger Things</h3><p>⭐ 8.9 | Sci-Fi</p>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ANIME PAGE ============ -->
+<section id="anime" class="anime-sec">
+  <div class="sec-head">
+    <h2>🎌 Anime <span>Page</span></h2>
+    <a href="anime.html">View All Anime →</a>
+</div>
+
+  <p style="color:#aaa;margin-bottom:20px">Best anime series and movies — Sub & Dub available</p>
+  <div class="grid" id="animeGrid">
+
+    <div class="card movie-item">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?w=500">
+
+    <div class="card-info"><h3>Naruto Shippuden</h3><p>⭐ 8.7 | 500 Episodes</p><span class="badge b-red">ANIME</span><span class="badge b-gold">SUB</span>
+        <a href="#" class="watch">▶ Watch</a>
+    </div>
+    </div>
+
+    <div class="card movie-item">
+        <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?w=500">
+
+        <div class="card-info"><h3>One Piece</h3><p>⭐ 9.0 | 1000+ Episodes</p><span class="badge b-red">ANIME</span>
+
+            <span class="badge b-green">ONGOING</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+    <div class="card movie-item">
+        <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?w=500">
+
+        <div class="card-info">
+            <h3>Attack on Titan</h3>
+            <p>⭐ 9.1 | 89 Episodes</p><span class="badge b-red">ANIME</span>
+            <span class="badge b-gold">DUB</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+
+    <div class="card movie-item">
+        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5b?w=500">
+        <div class="card-info"><h3>Demon Slayer</h3><p>⭐ 8.9 | 55 Episodes</p>
+            <span class="badge b-red">ANIME</span>
+            <span class="badge b-gold">SUB</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+        </div>
+
+    <div class="card movie-item"><img src="https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?w=500">
+
+        <div class="card-info"><h3>Jujutsu Kaisen</h3><p>⭐ 8.8 | 47 Episodes</p><span class="badge b-red">ANIME</span><span class="badge b-green">NEW</span><a href="#" class="watch">▶ Watch</a></div></div>
+    <div class="card movie-item"><img src="https://images.unsplash.com/photo-1618519764620-7403abdbdfe9?w=500"><div class="card-info"><h3>Dragon Ball Super</h3><p>⭐ 8.5 | 131 Episodes</p><span class="badge b-red">ANIME</span><span class="badge b-gold">DUB</span><a href="#" class="watch">▶ Watch</a></div></div>
+  </div>
+</section>
+
+<!-- ============ MOVIES PAGE ============ -->
+<section id="movies">
+  <div class="sec-head"><h2>🎬 Movies <span>Page</span></h2>
+    <a href="movies.html">View All Movies →</a></div>
+  <p style="color:#aaa;margin-bottom:20px">Latest Hollywood, Nollywood & Bollywood movies in HD</p>
+  <div class="grid">
+    <div class="card movie-item"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500">
+
+        <div class="card-info"><h3>Avengers: Endgame</h3><p>⭐ 8.4 | 2019 | Action</p>
+            <span class="badge b-red">HD</span>
+            <span class="badge b-gold">4K</span><a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+
+
+    <div class="card movie-item">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500">
+        <div class="card-info"><h3>John Wick 4</h3><p>⭐ 8.0 | 2023 | Action</p>
+            <span class="badge b-red">HD</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+
+    <div class="card movie-item">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=500">
+        <div class="card-info"><h3>King of Boys</h3><p>⭐ 8.1 | Nollywood | Crime</p>
+            <span class="badge b-green">NOLLYWOOD</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+
+    <div class="card movie-item"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=500">
+
+        <div class="card-info"><h3>Anikulapo</h3><p>⭐ 7.8 | Nollywood | Epic</p>
+            <span class="badge b-green">NOLLYWOOD</span>
+            <a href="#" class="watch">▶ Watch</a></div></div>
+    <div class="card movie-item"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500">
+        <div class="card-info"><h3>Dune: Part Two</h3><p>⭐ 8.6 | 2024 | Sci-Fi</p><span class="badge b-red">HD</span>
+            <span class="badge b-gold">4K</span><a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+
+    <div class="card movie-item"><img src="https://images.unsplash.com/photo-1596727147705-61a532a659bd?w=500">
+        <div class="card-info"><h3>Money Heist: Korea</h3><p>⭐ 8.3 | 2022 | Thriller</p>
+            <span class="badge b-red">HD</span><a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============ TV SHOWS PAGE ============ -->
+<section id="tvshows" class="tv-sec">
+
+  <div class="sec-head"><h2>📺 TV Shows <span>Page</span></h2>
+    <a href="tvshows.html">View All TV Shows →</a></div>
+  <p style="color:#aaa;margin-bottom:20px">Binge-watch complete seasons — Netflix, HBO, K-Drama & More</p>
+  <div class="grid">
+    <div class="card movie-item"><img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=500">
+        <div class="card-info"><h3>Stranger Things</h3><p>⭐ 8.9 | 4 Seasons | Sci-Fi</p>
+            <span class="badge b-red">NETFLIX</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+        </div>
+
+    <div class="card movie-item"><img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=500">
+        <div class="card-info"><h3>Money Heist</h3><p>⭐ 8.5 | 5 Seasons | Crime</p><span class="badge b-red">NETFLIX</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+    <div class="card movie-item"><img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?w=500">
+
+        <div class="card-info"><h3>Game of Thrones</h3><p>⭐ 9.2 | 8 Seasons | Fantasy</p>
+            <span class="badge b-gold">HBO</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+    <div class="card movie-item"><img src="https://images.unsplash.com/photo-1601944177327-f8867652837f?w=500">
+        <div class="card-info"><h3>Squid Game</h3><p>⭐ 8.4 | 3 Seasons | Thriller</p><span class="badge b-red">NETFLIX</span>
+
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+    <div class="card movie-item">
+        <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=500">
+        <div class="card-info"><h3>Wednesday</h3><p>⭐ 8.6 | 2 Seasons | Comedy</p>
+            <span class="badge b-red">NETFLIX</span><a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+    <div class="card movie-item">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=500">
+        <div class="card-info"><h3>Shanty Town</h3>
+            <p>⭐ 7.9 | 1 Season | Nollywood</p><span class="badge b-green">NOLLYWOOD</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+
+  <p><b>Vx STUDIOS</b> — Watch Movies, Anime & TV Shows Free</p>
+  <p style="margin-top:10px">Home | Anime | Movies | TV Shows | Contact Us</p>
+  <p style="margin-top:10px">© 2026 VxSTUDIOS. Made for movie lovers in Lagos.</p>
+
+</footer>
+
+<script src="dual.js"></script>
+
+
+</body>
+</html>
+    
+</body>
+</html>
