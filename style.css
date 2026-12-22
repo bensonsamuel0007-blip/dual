@@ -232,30 +232,23 @@ footer b{
     color:white;
 }
 
-/* Mobile */
-@media(max-width: 700px){
-header{
-    flex-direction: column;
-    gap: 4px;
-    padding: 8px 8px 10px 8px;
-}
-.logo{
-    font-size: 28px;
-    line-height: 1.1;
-    text-align: center;
-}
+@media(max-width:700px){
+.hero h1{
+    font-size:36px;
+} 
 nav{
     display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 4px 16px;
-    width: 100%;
-}
-nav a{
-    font-size: 15px;
-    padding: 2px 4px;
-    margin: 0;
-}
-
+    gap: 14px;
+} 
+.search{
+    display:none;
+} 
+header{
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    gap: 12px;
+    height: auto;
+    padding: 15px 10px;
+    }
 }
