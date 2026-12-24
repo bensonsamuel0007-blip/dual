@@ -17,7 +17,9 @@
     <a href="movies.html">Movies</a>
     <a href="tvshows.html">TV Shows</a>
   </nav>
-  <div class="search"><input type="text" id="searchInput" placeholder="🔍 Search movies..." onkeyup="searchMovies()"></div>
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="🔍 Search movies..." onkeyup="searchMovies()">
+</div>
 </header>
 
 <!-- ============ HOME ============ -->
@@ -28,8 +30,8 @@
     adventure and magic in one epic story.</p>
   <p style="margin-top:12px;color:#f5c518">⭐ 8.5 | 2024 | Action | Fantasy | 1 Season</p>
   <div class="hero-btns">
-    <a href="#movies" class="btn btn-red">▶ Watch Now</a>
-    <a href="#anime" class="btn btn-grey">+ My List</a>
+    <a href="movies.html" class="btn btn-red">▶ Watch Now</a>
+    <a href="anime.html" class="btn btn-grey">+ My List</a>
   </div>
 </section>
 
@@ -39,50 +41,7 @@
 <h2 class="section-title">⭐ My Picks </h2>
 <section class="movie-grid" id="picksGrid"></section>
 
-<!-- TRENDING -->
-<section>
-  <div class="sec-head">
-    <h2>🔥 Trending <span>Now</span></h2>
-    <a href="#movies">See All →</a>
-</div>
 
-  <div class="trending">
-    <div class="trend-card">
-        <img src="" alt="">
-    <div>
-        <h3>Black Panther 2</h3><p>⭐ 8.0 | Action</p>
-    </div>
-
-    </div>
-
-    <div class="trend-card">
-        <img src="" alt="">
-    <div>
-        <h3>Spider-Man: No Way Home</h3><p>⭐ 8.8 | Action</p>
-    </div>
-
-    </div>
-    <div class="trend-card">
-        <img src="">
-        <div>
-            <h3>The Batman</h3><p>⭐ 8.2 | Crime</p>
-        </div>
-    </div>
-    <div class="trend-card">
-        <img src="" alt="">
-        <div>
-            <h3>Stranger Things</h3><p>⭐ 8.9 | Sci-Fi</p>
-        </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ANIME PAGE ============ -->
-<section id="anime" class="anime-sec">
-  <div class="sec-head">
-    <h2>🎌 Anime <span>Page</span></h2>
-    <a href="anime.html">View All Anime →</a>
-</div>
 
   <p style="color:#aaa;margin-bottom:20px">Best anime series and movies — Sub & Dub available</p>
   <div class="grid" id="animeGrid">
@@ -151,6 +110,18 @@
             <a href="#" class="watch">▶ Watch</a>
         </div>
     </div>
+
+
+  <div class="card movie-item">
+        <img src="" alt="">
+        <div class="card-info">
+            <h3>Gurren lagann</h3>
+            <p>⭐ 8.5 | 41 Episodes</p>
+            <span class="badge b-red">ANIME</span>
+            <span class="badge b-gold">DUB</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
   </div>
 
 </section>
@@ -208,7 +179,16 @@
 
     <div class="card movie-item">
         <img src="" alt="">
-        <div class="card-info"><h3>Batman</h3>
+        <div class="card-info"><h3>Superman</h3>
+            <p>⭐ 8.3 | 2025| Action</p>
+            <span class="badge b-red">HD</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+
+    <div class="card movie-item">
+        <img src="" alt="">
+        <div class="card-info"><h3>Batman: Dark Knight</h3>
             <p>⭐ 8.3 | 2022 | Action</p>
             <span class="badge b-red">HD</span>
             <a href="#" class="watch">▶ Watch</a>
@@ -256,23 +236,36 @@
     <div class="card movie-item">
         <img src="" alt="">
         <div class="card-info">
-            <h3>Squid Game</h3><p>⭐ 8.4 | 3 Seasons | Survival Thriller</p><span class="badge b-red">NETFLIX</span>
-
+            <h3>Squid Game</h3>
+            <p>⭐ 8.4 | 3 Seasons | Survival Thriller</p>
+            <span class="badge b-red">NETFLIX</span>
             <a href="#" class="watch">▶ Watch</a>
         </div>
     </div>
 
     <div class="card movie-item">
         <img src="" alt="">
-        <div class="card-info"><h3>Wednesday</h3><p>⭐ 8.6 | 2 Seasons | Comedy</p>
-            <span class="badge b-red">NETFLIX</span><a href="#" class="watch">▶ Watch</a>
+        <div class="card-info"><h3>Wednesday</h3>
+            <p>⭐ 8.6 | 2 Seasons | Comedy</p>
+            <span class="badge b-red">NETFLIX</span>
+            <a href="#" class="watch">▶ Watch</a>
+        </div>
+    </div>
+
+  <div class="card movie-item">
+        <img src="" alt="">
+        <div class="card-info"><h3>13 Reasons Why</h3>
+            <p>⭐ 8.6 | 4 Seasons | Comedy</p>
+            <span class="badge b-red">NETFLIX</span>
+            <a href="#" class="watch">▶ Watch</a>
         </div>
     </div>
 
     <div class="card movie-item">
         <img src="" alt="">
         <div class="card-info"><h3>Shanty Town</h3>
-            <p>⭐ 7.9 | 1 Season | Nollywood</p><span class="badge b-green">NOLLYWOOD</span>
+            <p>⭐ 7.9 | 1 Season | Nollywood</p>
+            <span class="badge b-green">NOLLYWOOD</span>
             <a href="#" class="watch">▶ Watch</a>
         </div>
     </div>

@@ -50,7 +50,10 @@ const myPicks = ["John Wick 4",
    "Naruto",
     "Breaking Bad",
    "Dune: Part Two",
-    "Attack on Titan"];
+    "Attack on Titan",
+    "Hunter Hunter",
+    "The witcher",
+    "The Great Wall"];
 
   function createCard(item){
     const title = item.title || item.name;
@@ -109,7 +112,7 @@ async function loadExistingPosters() {
 async function loadHeroBackdrop() {
   const hero = document.querySelector(".hero");
   if (!hero) return;
-  const title= "Dune: Part Two";
+  const title= "Avatar: the last airbender";
   const item = await searchTMDB(title);
   if (!item?.backdrop_path) return;
   hero.style.backgroundImage = `linear-gradient(rgba(0,0,0, .55), rgba(0,0,0, .85)),
@@ -149,3 +152,31 @@ loadTrending();
 loadMyPicks();
 loadExistingPosters();
 loadHeroBackdrop();
+
+
+
+async function loadFixedHero() {
+  const hero = document.querySelector("#hero[data-title]");
+  if (!hero) return;
+  const {title, type} = hero.dataset;
+
+  const res = await fetch(`https://api.themoviedb.org/3/search/${type}?api_key=$
+    {TMDB_KEY}&query=${encodeURIComponent(title)}`);
+    const data = await res.json();
+    const item = data.results?.[0];
+    if (!item) return;
+
+    hero.style.backgroundImage = `linear-gradient(to top, rgba(0,0,0, .95), rgba(0,0,0, .25)),
+    url(https://image.tmdb.org/t/p/w1280${item.backdrop_path})`;
+    hero.querySelector(".hero-title").textContent = item.title || item.name;
+    hero.querySelector(".hero-overview").textContent = item.overview;
+    hero.querySelector(".hero-meta").textContent = `${item.vote_average.toFixed(1)} | $
+    {(item.release_date || item.first_air_date || "").slice(0,4)}`;
+
+    const btn = hero.querySelector(".hero-watch");
+    btn.classList.add("movie-item");
+    btn.dataset.id = item.id;
+    btn.dataset.type = type;
+}
+
+loadFixedHero();
