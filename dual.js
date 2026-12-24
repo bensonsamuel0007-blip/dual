@@ -46,7 +46,7 @@ if(searchInput){
 
 const TMDB_KEY = "763c6c62a60db9bd313a8fd179b2e658";
 
-const myPicks = ["John Wick: Chapter 4",
+const myPicks = ["John Wick 4",
    "Naruto",
     "Breaking Bad",
    "Dune: Part Two",
@@ -75,7 +75,7 @@ const myPicks = ["John Wick: Chapter 4",
   async function loadTrending() {
     const grid = document.querySelector("#trendingGrid");
     if (!grid) return;
-    const res = await fetch(`https://api.themoviedb.org/3/trending/all/week?api_keys=${TMDB_KEY}`);
+    const res = await fetch(`https://api.themoviedb.org/3/trending/all/week?api_key=${TMDB_KEY}`);
     const data = await res.json();
     grid.innerHTML = data.results.filter(i => i.poster_path).map(createCard).join("");
   }
@@ -84,6 +84,7 @@ const myPicks = ["John Wick: Chapter 4",
     const grid = document.querySelector("#picksGrid");
     if (!grid) return;
     for (const title of myPicks){
+      const item = await searchTMDB(title);
       if (item) grid.innerHTML += createCard(item);
     }
   }
@@ -95,6 +96,8 @@ async function loadExistingPosters() {
   for (const card of oldCards){
     const title = card.querySelector("h3")?.textContent.trim();
     const img = card.querySelector("img");
+    if (!title || !img) continue;
+     const item = await searchTMDB(title);
     if (!item) continue;
     img.src = `https://image.tmdb.org/t/p/w342${item.poster_path}`;
     img.alt = title;
@@ -103,7 +106,7 @@ async function loadExistingPosters() {
   }
 }
 
-async function loaderHeroBackdrop() {
+async function loadHeroBackdrop() {
   const hero = document.querySelector(".hero");
   if (!hero) return;
   const title= "Dune: Part Two";
@@ -145,4 +148,4 @@ if (trailerModal){
 loadTrending();
 loadMyPicks();
 loadExistingPosters();
-loaderHeroBackdrop();
+loadHeroBackdrop();
